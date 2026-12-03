@@ -1,0 +1,18 @@
+# C++ compilation artifacts
+*.o
+*.out
+*.exe
+build/
+a.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated simulation output
+output/
+
+# Environment and credentials
+.env
